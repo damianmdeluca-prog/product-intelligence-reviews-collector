@@ -1,0 +1,79 @@
+product_url,name,value
+https://web-scraping.dev/product/1,material,Premium quality chocolate
+https://web-scraping.dev/product/1,flavors,Available in Orange and Cherry flavors
+https://web-scraping.dev/product/1,sizes,"Available in small, medium, and large boxes"
+https://web-scraping.dev/product/1,brand,ChocoDelight
+https://web-scraping.dev/product/1,care instructions,"Store in a cool, dry place"
+https://web-scraping.dev/product/1,purpose,Ideal for gifting or self-indulgence
+https://web-scraping.dev/product/2,flavor,Bold cherry cola blend
+https://web-scraping.dev/product/2,caffeine_content,Contains 90mg of caffeine per serving
+https://web-scraping.dev/product/2,sugar_content,No added sugars
+https://web-scraping.dev/product/2,brand,GameFuel
+https://web-scraping.dev/product/2,care_instructions,Enjoy chilled for best taste
+https://web-scraping.dev/product/2,purpose,Crafted to provide sustained energy during gaming sessions
+https://web-scraping.dev/product/2,container,"Housed in a captivating, reusable potion-like bottle"
+https://web-scraping.dev/product/3,flavor,Refreshing mint and citrus blend
+https://web-scraping.dev/product/3,caffeine_content,Contains 90mg of caffeine per serving
+https://web-scraping.dev/product/3,sugar_content,No added sugars
+https://web-scraping.dev/product/3,brand,GameFuel
+https://web-scraping.dev/product/3,care_instructions,Serve chilled for optimal flavor
+https://web-scraping.dev/product/3,purpose,Designed for boosting energy during gaming sessions
+https://web-scraping.dev/product/3,container,"Comes in a distinctive, reusable potion-like bottle"
+https://web-scraping.dev/product/4,flavor,Intense berry fusion
+https://web-scraping.dev/product/4,caffeine_content,Contains 80mg of caffeine per serving
+https://web-scraping.dev/product/4,sugar_content,No added sugars
+https://web-scraping.dev/product/4,brand,GameFuel
+https://web-scraping.dev/product/4,care_instructions,Best served chilled
+https://web-scraping.dev/product/4,purpose,Aimed at enhancing gaming performance and focus
+https://web-scraping.dev/product/4,container,"Packaged in a unique, reusable potion-like bottle"
+https://web-scraping.dev/product/5,flavor,Unique citrus flavor
+https://web-scraping.dev/product/5,caffeine_content,Contains 80mg of caffeine per serving
+https://web-scraping.dev/product/5,sugar_content,No added sugars
+https://web-scraping.dev/product/5,brand,GameFuel
+https://web-scraping.dev/product/5,care_instructions,Serve chilled for the best taste
+https://web-scraping.dev/product/5,purpose,Ideal for gaming sessions or when you need a quick energy boost
+https://web-scraping.dev/product/5,container,"Packaged in a unique, reusable potion-like bottle"
+https://web-scraping.dev/product/6,flavor,Fiery tropical fusion
+https://web-scraping.dev/product/6,caffeine_content,Contains 100mg of caffeine per serving
+https://web-scraping.dev/product/6,sugar_content,No added sugars
+https://web-scraping.dev/product/6,brand,GameFuel
+https://web-scraping.dev/product/6,care_instructions,Best when served chilled
+https://web-scraping.dev/product/6,purpose,Engineered to enhance focus and endurance during intense gaming
+https://web-scraping.dev/product/6,container,"Stored in a unique, reusable dragon-shaped potion bottle"
+https://web-scraping.dev/product/7,material,"Waterproof upper, rugged outsole"
+https://web-scraping.dev/product/7,comfort,Cushioned insole for maximum comfort
+https://web-scraping.dev/product/7,traction,Rugged outsole for excellent traction
+https://web-scraping.dev/product/7,fit,True to size
+https://web-scraping.dev/product/7,design,Mixed color design
+https://web-scraping.dev/product/7,sizes,Available in a range of sizes from 6 to 14
+https://web-scraping.dev/product/7,brand,OutdoorGear
+https://web-scraping.dev/product/7,care instructions,Wipe clean with a damp cloth
+https://web-scraping.dev/product/8,material,Premium faux leather
+https://web-scraping.dev/product/8,design,Elegant strappy design
+https://web-scraping.dev/product/8,comfort,Comfortable footbed
+https://web-scraping.dev/product/8,heel,Sturdy high heel
+https://web-scraping.dev/product/8,closure,Adjustable buckle closure
+https://web-scraping.dev/product/8,colors,"Available in black, red, nude, and silver"
+https://web-scraping.dev/product/8,sizes,Available in a range of sizes from 5 to 10
+https://web-scraping.dev/product/8,fit,True to size
+https://web-scraping.dev/product/8,brand,Elevate
+https://web-scraping.dev/product/8,care instructions,Wipe clean with a soft cloth
+https://web-scraping.dev/product/9,material,Breathable mesh upper with synthetic overlays
+https://web-scraping.dev/product/9,comfort,Cushioned midsole for shock absorption
+https://web-scraping.dev/product/9,traction,Durable rubber outsole for excellent grip
+https://web-scraping.dev/product/9,design,Sleek design for stylish runners
+https://web-scraping.dev/product/9,colors,Available in mixed color design
+https://web-scraping.dev/product/9,sizes,Available in a range of sizes from 6 to 15
+https://web-scraping.dev/product/9,fit,True to size
+https://web-scraping.dev/product/9,brand,StrideAhead
+https://web-scraping.dev/product/9,care instructions,Spot clean with a damp cloth
+https://web-scraping.dev/product/10,material,Breathable fabric upper with synthetic overlays
+https://web-scraping.dev/product/10,light,LED lights in the outsole
+https://web-scraping.dev/product/10,closure,Adjustable hook and loop closure
+https://web-scraping.dev/product/10,comfort,Cushioned footbed for comfortable wear
+https://web-scraping.dev/product/10,durability,Highly durable for active play
+https://web-scraping.dev/product/10,colors,Available in exciting colors of red and blue
+https://web-scraping.dev/product/10,sizes,Range of sizes for kids aged 4-10
+https://web-scraping.dev/product/10,safety,Tested for safety and durability
+https://web-scraping.dev/product/10,care instructions,Surface washable
+https://web-scraping.dev/product/10,brand,MagicSteps

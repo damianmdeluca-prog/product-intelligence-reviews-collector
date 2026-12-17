@@ -1,0 +1,33 @@
+product_url,name
+https://web-scraping.dev/product/1,"orange, small"
+https://web-scraping.dev/product/1,"orange, medium"
+https://web-scraping.dev/product/1,"orange, large"
+https://web-scraping.dev/product/1,"cherry, small"
+https://web-scraping.dev/product/1,"cherry, medium"
+https://web-scraping.dev/product/1,"cherry, large"
+https://web-scraping.dev/product/2,one
+https://web-scraping.dev/product/2,pack of six
+https://web-scraping.dev/product/3,one
+https://web-scraping.dev/product/3,pack of six
+https://web-scraping.dev/product/4,one
+https://web-scraping.dev/product/4,pack of six
+https://web-scraping.dev/product/5,one
+https://web-scraping.dev/product/5,pack of six
+https://web-scraping.dev/product/6,one
+https://web-scraping.dev/product/6,pack of six
+https://web-scraping.dev/product/7,size 6
+https://web-scraping.dev/product/7,size 7
+https://web-scraping.dev/product/7,size 8
+https://web-scraping.dev/product/7,size 9
+https://web-scraping.dev/product/8,"beige, size 6"
+https://web-scraping.dev/product/8,"beige, size 7"
+https://web-scraping.dev/product/8,"beige, size 8"
+https://web-scraping.dev/product/8,"blue, size 9"
+https://web-scraping.dev/product/9,size 9
+https://web-scraping.dev/product/9,size 10
+https://web-scraping.dev/product/9,size 11
+https://web-scraping.dev/product/9,size 12
+https://web-scraping.dev/product/10,"red, size 5"
+https://web-scraping.dev/product/10,"red, size 6"
+https://web-scraping.dev/product/10,"blue, size 5"
+https://web-scraping.dev/product/10,"blue, size 6"

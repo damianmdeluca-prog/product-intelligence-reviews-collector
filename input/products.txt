@@ -1,0 +1,10 @@
+https://web-scraping.dev/product/1
+https://web-scraping.dev/product/2
+https://web-scraping.dev/product/3
+https://web-scraping.dev/product/4
+https://web-scraping.dev/product/5
+https://web-scraping.dev/product/6
+https://web-scraping.dev/product/7
+https://web-scraping.dev/product/8
+https://web-scraping.dev/product/9
+https://web-scraping.dev/product/10

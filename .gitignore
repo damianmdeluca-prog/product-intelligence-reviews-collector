@@ -1,0 +1,8 @@
+*.py[cod]
+*.log
+output/
+.scrapy/
+*.csv
+.venv/
+venv/
+!examples/*.csv
